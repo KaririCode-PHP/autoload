@@ -2,6 +2,7 @@ version: '3.8'
 
 services:
   php:
+    container_name: kariri-autoload
     build:
       context: .
       dockerfile: .docker/php/Dockerfile
