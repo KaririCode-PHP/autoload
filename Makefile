@@ -84,6 +84,15 @@ composer-install:
 	fi
 	@echo "${GREEN}${CHECK_MARK} Operação do Composer concluída!${NC}"
 
+## composer-remove: Remove dependências do Composer. Uso: make composer-remove PKG="vendor/package"
+composer-remove:
+	@if [ -z "$(PKG)" ]; then \
+		echo "${RED}${WARNING}  Você deve especificar um pacote para remover. Uso: make composer-remove PKG=\"vendor/package\"${NC}"; \
+	else \
+		$(EXEC_PHP) composer remove $(PKG); \
+		echo "${GREEN}${CHECK_MARK} Pacote $(PKG) removido com sucesso!${NC}"; \
+	fi
+
 ## composer-update: Atualiza dependências do Composer
 composer-update:
 	@echo "${GREEN}${INFO} Atualizando dependências do Composer...${NC}"
