@@ -1,6 +1,12 @@
 {
   "name": "kariri/autoload",
   "description": "Autoloader component for Kariri PHP Framework",
+  "keywords": [
+    "autoloader",
+    "php",
+    "framework",
+    "kariri"
+  ],
   "type": "library",
   "license": "MIT",
   "authors": [
@@ -31,5 +37,9 @@
   },
   "scripts": {
     "post-install-cmd": "Kariri\\Autoload\\Installer::install"
+  },
+  "support": {
+    "issues": "https://github.com/Kariri-PHP-Framework/kariri-autoload/issues",
+    "source": "https://github.com/Kariri-PHP-Framework/kariri-autoload"
   }
 }
