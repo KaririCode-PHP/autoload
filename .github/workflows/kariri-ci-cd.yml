@@ -38,7 +38,7 @@ jobs:
         run: composer validate
 
       - name: Coding Standards Check
-        run: composer run-script php-cs-fixer fix -- --dry-run --diff
+        run: vendor/bin/php-cs-fixer fix --dry-run --diff
 
   static-analysis:
     needs: setup-and-lint
