@@ -35,16 +35,16 @@ jobs:
           restore-keys: ${{ runner.os }}-composer-
 
       - name: Install Composer dependencies
-        run: make composer-install
+        run: composer install --prefer-dist --no-progress
 
       - name: Code Style Check
-        run: make cs-check
+        run: ./vendor/bin/phpcs src/ tests/
 
       - name: Static Analysis
-        run: make stan
+        run: ./vendor/bin/phpstan analyse
 
       - name: Run Tests
-        run: make test
+        run: ./vendor/bin/phpunit --coverage-text --colors=always tests
 
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v3
@@ -52,7 +52,7 @@ jobs:
           files: ./coverage.xml
 
       - name: Security Check
-        run: make security-check
+        run: ./vendor/bin/security-checker security:check
 
   deploy:
     needs: build
@@ -80,11 +80,13 @@ jobs:
           restore-keys: ${{ runner.os }}-composer-
 
       - name: Install Composer dependencies
-        run: make composer-install
+        run: composer install --no-dev --prefer-dist --no-progress
 
-      # - name: Deploy to Packagist
-      #   env:
-      #     PACKAGIST_TOKEN: ${{ secrets.PACKAGIST_TOKEN }}
-      #   run: |
-      #     composer config --global --auth http-basic.packagist.com ${{ secrets.PACKAGIST_TOKEN }}
-      #     composer publish
+    # Adicione as etapas necessárias para implantação aqui
+    # Por exemplo:
+    # - name: Deploy to Packagist
+    #   env:
+    #     PACKAGIST_TOKEN: ${{ secrets.PACKAGIST_TOKEN }}
+    #   run: |
+    #     composer config --global --auth http-basic.packagist.com ${{ secrets.PACKAGIST_TOKEN }}
+    #     composer publish
