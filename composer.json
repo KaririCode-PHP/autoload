@@ -7,6 +7,7 @@
     "framework",
     "kariri"
   ],
+  "homepage": "https://kariri-php-framework.growthcode.com.br",
   "type": "library",
   "license": "MIT",
   "authors": [

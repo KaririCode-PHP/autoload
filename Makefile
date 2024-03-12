@@ -102,7 +102,7 @@ composer-update:
 ## test: Executa testes
 test:
 	@echo "${GREEN}${INFO} Executando testes...${NC}"
-	$(EXEC_PHP) ./vendor/bin/phpunit
+	$(EXEC_PHP) ./vendor/bin/phpunit --testdox tests
 	@echo "${GREEN}${CHECK_MARK} Testes concluídos!${NC}"
 
 ## coverage: Executar a cobertura de testes com formatação visual

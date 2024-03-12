@@ -2,11 +2,9 @@
 /.idea/
 *.sublime-project
 *.sublime-workspace
-/phpunit.xml
 /.phpunit.result.cache
 /.php_cs.cache
 /.php_cs.dist.cache
-/phpstan.neon
 /phpstan.neon.dist
 /phpstan.neon.cache
 /.phpstan.result.cache
@@ -57,6 +55,6 @@ coverage/
 ._*
 temp/
 tmp/
-.php-cs-fixer.php
 composer.lock
 .vscode/launch.json
+.vscode/extensions.json
