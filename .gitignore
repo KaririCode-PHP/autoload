@@ -55,6 +55,5 @@ coverage/
 ._*
 temp/
 tmp/
-composer.lock
 .vscode/launch.json
 .vscode/extensions.json
