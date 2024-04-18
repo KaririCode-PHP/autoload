@@ -1,0 +1,22 @@
+@startuml
+
+namespace KaririCode.Autoload {
+    class Autoloader {
+        - static ROOT_DIR : string
+        - static prefixes : array
+        - static classMap : array
+        - static cacheFile : string
+        - static cacheLoaded : bool
+
+        + static register(cacheFile : string) : void
+        + static unregister() : void
+        + static addNamespacePrefix(prefix : string, baseDir : string) : void
+        - static loadClass(className : string) : void
+        - static getFileNameForClass(className : string) : string
+        - static loadCache() : void
+        - static saveCache() : void
+        - static fallbackToDefaultAutoloader(className : string) : void
+    }
+}
+
+@enduml
