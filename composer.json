@@ -21,19 +21,16 @@
   },
   "autoload": {
     "psr-4": {
-      "Kariri\\Autoload\\": "src/"
+      "KaririCode\\Autoload\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "Kariri\\Autoload\\Tests\\": "tests/"
+      "KaririCode\\Autoload\\Tests\\": "tests/"
     }
   },
-  "scripts": {
-    "post-install-cmd": "Kariri\\Autoload\\Installer::install"
-  },
   "support": {
-    "issues": "https://github.com/Kariri-PHP-Framework/kariri-autoload/issues",
-    "source": "https://github.com/Kariri-PHP-Framework/kariri-autoload"
+    "issues": "https://github.com/KaririCode-PHP/autoload/issues",
+    "source": "https://github.com/KaririCode-PHP/autoload"
   }
 }
