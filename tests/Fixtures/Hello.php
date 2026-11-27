@@ -1,8 +1,10 @@
 <?php
 
+declare(strict_types=1);
+
 namespace KaririCode;
 
-final class Test
+final class Hello
 {
     public function sayHello(): void
     {
