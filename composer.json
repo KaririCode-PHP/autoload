@@ -29,13 +29,6 @@
       "Kariri\\Autoload\\Tests\\": "tests/"
     }
   },
-  "require-dev": {
-    "friendsofphp/php-cs-fixer": "^3.51",
-    "phpstan/phpstan": "^1.10",
-    "phpunit/phpunit": "^11.0",
-    "squizlabs/php_codesniffer": "^3.9",
-    "enlightn/security-checker": "^2.0"
-  },
   "scripts": {
     "post-install-cmd": "Kariri\\Autoload\\Installer::install"
   },
